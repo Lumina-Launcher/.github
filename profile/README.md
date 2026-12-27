@@ -1,6 +1,6 @@
 ## Lumina Launcher
 
-Lumina 是一款免费的 Minecraft Java 版启动器，适用于 Windows。支持版本管理、模组安装和整合包导入，也支持第三方插件。
+Lumina 是一款免费的 Minecraft Java 版启动器，适用于 Windows。你可以用它管理游戏版本、安装模组、导入整合包，也可以按需安装第三方插件。
 
 目前正在内测，暂未开放下载。
 
