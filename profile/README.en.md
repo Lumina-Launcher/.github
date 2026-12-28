@@ -12,7 +12,7 @@ Choose the official extensions you need. They load only when you use them.
 
 - **Create schematics** — Rotate a build, inspect each layer and check the materials list.
 - **Ray tracing & export** — Light a schematic in real time with PBR textures and export PNGs up to 8K.
-- **Terrain** — In development. Adjust continent scale and compare elevation and biomes.
+- **Live terrain tuning** — In development. See terrain and biome changes live without opening Minecraft and running Chunky after each adjustment.
 - **Skin editor** — In development.
 
 Lumina and its official extensions are closed source. The public plugin API lets you add features or redesign the launcher interface.
