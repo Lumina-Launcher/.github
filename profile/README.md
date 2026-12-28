@@ -1,17 +1,20 @@
-[![Lumina](https://raw.githubusercontent.com/Lumina-Launcher/Lumina-Launcher/main/assets/brand/banner.svg)](https://lumina-launcher.github.io/Lumina-Launcher/?lang=zh-CN)
+![Lumina](https://raw.githubusercontent.com/Lumina-Launcher/Lumina-Launcher/main/assets/brand/banner.svg)
 
-[官网](https://lumina-launcher.github.io/Lumina-Launcher/?lang=zh-CN) · [项目仓库](https://github.com/Lumina-Launcher/Lumina-Launcher) · [问题反馈](https://github.com/Lumina-Launcher/Lumina-Launcher/issues) · [English](https://github.com/Lumina-Launcher/.github/blob/main/profile/README.en.md)
+[官网](https://lumina-launcher.github.io/Lumina-Launcher/?lang=zh-CN) · [公开仓库](https://github.com/Lumina-Launcher/Lumina-Launcher) · [问题反馈](https://github.com/Lumina-Launcher/Lumina-Launcher/issues) · [English](https://github.com/Lumina-Launcher/.github/blob/main/profile/README.en.md)
 
-Lumina 是一款免费的 Minecraft Java 版启动器，适用于 Windows。支持管理游戏版本、安装模组和导入导出整合包。目前仅限邀请测试。
+**Lumina 是一款轻量、高效的 Minecraft Java 版启动器。** 启动快，占用低，支持管理游戏版本、模组和整合包。
+
+适用于 Windows 10 / 11 x64。免费，目前仅限邀请测试。
 
 ## 一切皆插件
 
-**官方扩展**　「机械动力蓝图」支持逐层预览和材料统计。「渲染与导出」支持布光和 8K 出图。安装「重度光影」后，还能实时预览光追效果。
+官方扩展按需安装，用到时才加载。
 
-**社区插件**　用 Lumina API 1 开发预览版自定义首页、查看服务器状态，或统计蓝图用料。
+- **机械动力蓝图**　旋转蓝图、逐层查看结构，核对材料清单。
+- **光追渲染与导出**　加载 PBR 材质，实时调光，最高可导出 8K 图片。
+- **地形预览**　开发中，已支持调整大陆尺度，切换海拔和生物群系图层。
+- **皮肤编辑器**　开发中。
 
-[API 文档](https://lumina-launcher.github.io/Lumina-Launcher/api/?lang=zh-CN#start) · [在线示例](https://lumina-launcher.github.io/Lumina-Launcher/api/?lang=zh-CN#examples) · [SDK](https://github.com/Lumina-Launcher/Lumina-Launcher/blob/main/api/README.md) · [示例代码](https://github.com/Lumina-Launcher/Lumina-Launcher/tree/main/api/examples)
+启动器和官方扩展闭源，插件 API 对外开放。你可以添加新功能，也可以重新设计启动器界面。
 
-[![栖水茶街夜景，右侧为茶桌的 1080p 和 8K 局部对比](https://raw.githubusercontent.com/Lumina-Launcher/Lumina-Launcher/main/assets/night/detail.webp)](https://lumina-launcher.github.io/Lumina-Launcher/?lang=zh-CN#detail)
-
-[灯光演示](https://lumina-launcher.github.io/Lumina-Launcher/?lang=zh-CN#studio) · [1080p 与 8K 细节对比](https://lumina-launcher.github.io/Lumina-Launcher/?lang=zh-CN#detail)
+[插件开发文档](https://lumina-launcher.github.io/Lumina-Launcher/api/?lang=zh-CN#start) · API 1 开发预览，含 SDK 和示例。
